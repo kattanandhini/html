@@ -1,0 +1,20 @@
+# HR Analysis Dashboard - Power BI
+
+## Overview
+An interactive HR Analytics Dashboard developed using Microsoft Power BI to analyze employee data and identify workforce trends.
+
+## Tools Used
+- Power BI
+- Power Query
+- DAX
+
+## Key Features
+- Total Employee Count
+- Employee Attrition Analysis
+- Department-wise Analysis
+- Gender and Job Role Analysis
+- Employee Tenure Analysis
+- Interactive Filters and Slicers
+
+## Project File
+Hr analysis.pbix
